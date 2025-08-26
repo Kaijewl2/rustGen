@@ -6,6 +6,7 @@ edition = "2024"
 [dependencies]
 beryllium = "0.13.3"
 bytemuck = "1"
+learn-opengl = "0.0.0"
 ogl33 = { version = "0.2", features = ["debug_error_checks"] }
 ultraviolet = "0.7"
 

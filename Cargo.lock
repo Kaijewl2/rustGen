@@ -72,6 +72,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "learn-opengl"
+version = "0.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "2cd2c1eb36325f49a4ebd99e1b32c71c4af094228fea9e4d9a3d20b10a0fb894"
+dependencies = [
+ "bytemuck",
+ "ogl33 0.1.6",
+]
+
+[[package]]
 name = "libc"
 version = "0.2.175"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -93,6 +103,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "915b1b472bc21c53464d6c8461c9d3af805ba1ef837e1cac254428f4a77177b1"
 dependencies = [
  "malloc_buf",
+]
+
+[[package]]
+name = "ogl33"
+version = "0.1.6"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a009646767fd87fcf12e59b8368938c8da5a2dda5b2aec331a58f09f77072310"
+dependencies = [
+ "libc",
 ]
 
 [[package]]
@@ -146,7 +165,8 @@ dependencies = [
  "beryllium",
  "bytemuck",
  "imagine",
- "ogl33",
+ "learn-opengl",
+ "ogl33 0.2.0",
  "ultraviolet",
 ]
 
